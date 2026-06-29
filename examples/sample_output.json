@@ -1,0 +1,72 @@
+[
+  {
+    "property_id": "31560967",
+    "address": null,
+    "city": "Austin",
+    "state": "TX",
+    "zip": "78727",
+    "price": 675000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2627,
+    "lot_size": null,
+    "year_built": 1992,
+    "property_type": "house",
+    "status": "coming_soon",
+    "days_on_market": 1,
+    "latitude": 30.4284016,
+    "longitude": -97.7381506,
+    "url": "https://www.redfin.com/TX/Austin/Undisclosed-address-78727/home/31560967",
+    "scraped_at": "2026-06-10T16:26:07Z",
+    "parse_confidence": 0.85,
+    "warnings": [
+      "missing_address"
+    ]
+  },
+  {
+    "property_id": "31158292",
+    "address": null,
+    "city": "Austin",
+    "state": "TX",
+    "zip": "78703",
+    "price": 745000,
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1038,
+    "lot_size": null,
+    "year_built": 2007,
+    "property_type": "condo",
+    "status": "coming_soon",
+    "days_on_market": 1,
+    "latitude": 30.2689443,
+    "longitude": -97.7541734,
+    "url": "https://www.redfin.com/TX/Austin/Undisclosed-address-78703/home/31158292",
+    "scraped_at": "2026-06-10T16:26:07Z",
+    "parse_confidence": 0.85,
+    "warnings": [
+      "missing_address"
+    ]
+  },
+  {
+    "property_id": "44652261",
+    "address": "7309 Lookout Bluff Ter Unit D5 Unit D5",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "78735",
+    "price": 570000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1925,
+    "lot_size": null,
+    "year_built": null,
+    "property_type": "house",
+    "status": "coming_soon",
+    "days_on_market": 1,
+    "latitude": 30.243241,
+    "longitude": -97.87532,
+    "url": "https://www.redfin.com/TX/Austin/7309-Lookout-Bluff-Ter-78735/unit-D5/home/44652261",
+    "scraped_at": "2026-06-10T16:26:07Z",
+    "parse_confidence": 1,
+    "warnings": []
+  }
+]
